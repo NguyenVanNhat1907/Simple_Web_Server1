@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server Status | Python Socket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="card-header">
+            <h1>HTTP Server Control Panel</h1>
+            <div class="subtitle">Python Socket Implementation | Port: 8080</div>
+        </div>
+        <div class="card-body">
+            <div class="section-title">GET Method Status</div>
+            <div class="status-box">
+                <span class="status-label">Endpoint: /index.html</span>
+                <span class="status-badge">200 OK</span>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <div class="section-title">POST Request Simulation</div>
+            <form action="/" method="POST">
+                <div class="form-group">
+                    <label>Client ID (Username)</label>
+                    <input type="text" name="username" placeholder="e.g. root_admin">
+                </div>
+                <div class="form-group">
+                    <label>Payload Data (Message)</label>
+                    <input type="text" name="message" placeholder="e.g. System check initialized">
+                </div>
+                <button type="submit">SEND POST REQUEST</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
